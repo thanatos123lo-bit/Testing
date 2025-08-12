@@ -1,0 +1,22 @@
+<!D0CTYPE!>
+<html lang="en">
+<header>
+  <meta charset="utf-8">
+  <title>Testing coding from freecodebootcamp</title>
+</header>
+
+<main>
+  <head>
+    <h1>Volunteering opporitunities at Capuchino High School!</h1>
+
+  <h2>Here is all of the volunteering opporitunities at cap</h2>
+
+  <section>
+    <h2><a href="https://www.pacificbeachcoalition.org">Pacific Beach coaltion</a></h2>
+    <p>Pacific Beach coaltion is an amazing volunteering opporitunity for students who love the beach and mother nature and want to help back with the community for cleaning trash</p>
+    <p>You can sign up to volunteer at multiple beaches with the link above</p>
+  </section>
+</main>
+</html>
+
+  
